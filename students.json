@@ -1,0 +1,31 @@
+{
+  "students": [
+    {
+      "name": "Ananya",
+      "roll_no": "101",
+      "marks": {
+        "Maths": 85,
+        "Physics": 78,
+        "Chemistry": 92
+      }
+    },
+    {
+      "name": "Rahul",
+      "roll_no": "102",
+      "marks": {
+        "Maths": 73,
+        "Physics": 88,
+        "Chemistry": 79
+      }
+    },
+    {
+      "name": "Priya",
+      "roll_no": "103",
+      "marks": {
+        "Maths": 90,
+        "Physics": 95,
+        "Chemistry": 89
+      }
+    }
+  ]
+}
